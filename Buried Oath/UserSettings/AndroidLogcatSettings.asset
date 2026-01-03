@@ -1,0 +1,467 @@
+{
+    "m_SelectedDeviceId": "R58RC1LJ76Y",
+    "m_SelectedProcess": {
+        "deviceId": "R58RC1LJ76Y",
+        "name": "com.DefaultCompany.BuriedOath",
+        "processId": 2570,
+        "exited": false
+    },
+    "m_SelectedPriority": 0,
+    "m_KnownProcessesForSerialization": [
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 21521,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 23905,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 31422,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 25678,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 26781,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 29941,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 30428,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 30811,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 6008,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 27352,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 29512,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 13948,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 16029,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 20905,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 4414,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 5463,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 28382,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 21720,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 5186,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 5739,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 14700,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 18310,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 11361,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 17551,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 18312,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 31068,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 32098,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 423,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 3340,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 22742,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 23796,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 24214,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 30157,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 13982,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.com.unity.template.mobile2D",
+            "processId": 18552,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 22185,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 21070,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 23061,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 23641,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 17454,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 18313,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 9952,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 31511,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 31124,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 3889,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 5196,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 30027,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 7448,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Projekt",
+            "processId": 29808,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Kiepskiedusze",
+            "processId": 27709,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Kiepskiedusze",
+            "processId": 21870,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Kiepskiedusze",
+            "processId": 8538,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Kiepskiedusze",
+            "processId": 26018,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.Kiepskiedusze",
+            "processId": 29824,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.BuriedOath",
+            "processId": 13437,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.BuriedOath",
+            "processId": 20848,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.BuriedOath",
+            "processId": 31180,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.BuriedOath",
+            "processId": 8283,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.BuriedOath",
+            "processId": 11605,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.BuriedOath",
+            "processId": 18218,
+            "exited": false
+        },
+        {
+            "deviceId": "R58RC1LJ76Y",
+            "name": "com.DefaultCompany.BuriedOath",
+            "processId": 2570,
+            "exited": false
+        }
+    ],
+    "m_Tags": {
+        "m_Entries": [
+            {
+                "m_Name": "Filter by all listed tags",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "No Filter",
+                "m_Selected": true
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Tag Control...",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "Unity",
+                "m_Selected": false
+            },
+            {
+                "m_Name": "CRASH",
+                "m_Selected": false
+            }
+        ]
+    },
+    "m_ExtraWindowState": {
+        "Type": 0,
+        "Height": 0.0
+    },
+    "m_MemoryViewerState": {
+        "MemoryWindowWidth": 170.0,
+        "MemoryTypeEnabled": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+        ],
+        "MemoryGroup": 2,
+        "AutoCapture": true
+    },
+    "m_FilterOptions": {
+        "m_Filter": "",
+        "m_UseRegularExpressions": false,
+        "m_MatchCase": false
+    },
+    "m_SymbolPaths": [],
+    "m_CaptureVideoSettings": {
+        "TimeLimitEnabled": false,
+        "TimeLimit": 180,
+        "VideoSizeEnabled": false,
+        "VideoSizeX": 1280,
+        "VideoSizeY": 720,
+        "BitRateEnabled": false,
+        "BitRateK": 20000,
+        "DisplayIdEnabled": false,
+        "DisplayId": ""
+    },
+    "m_ScreenCaptureSettings": {
+        "Mode": 0,
+        "m_LastSaveLocation": [
+            "C:\\Users\\Damian\\Projekt",
+            "C:\\Users\\Damian\\Projekt"
+        ]
+    },
+    "m_InputSettings": {
+        "ShiftModifier": false,
+        "SendText": "",
+        "PosixKillSignal": 0,
+        "TargetProcess": {
+            "deviceId": "",
+            "name": "",
+            "processId": 0,
+            "exited": false
+        }
+    },
+    "m_AutoScroll": 2
+}

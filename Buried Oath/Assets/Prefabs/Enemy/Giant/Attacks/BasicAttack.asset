@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2df876af5d43494192b9f7f3ebc69e2, type: 3}
+  m_Name: BasicAttack
+  m_EditorClassIdentifier: 
+  attackName: BasicAttack
+  animationTrigger: basicAttack
+  animationStateName: BasicAttack
+  attackClips:
+  - {fileID: -7470489156361778335, guid: 93446a44fa11ae44f9ce853c81c1fe87, type: 3}
+  - {fileID: -7470489156361778335, guid: 93446a44fa11ae44f9ce853c81c1fe87, type: 3}
+  range: 2.5
+  leftHand: 1
+  RightHand: 1
+  attackCost: 0
+  isAnimationFinished: 1
+  coolDown: 1.5
